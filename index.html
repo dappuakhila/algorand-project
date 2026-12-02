@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Algorand Certificate Verification</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f4f8;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            max-width: 450px;
+            margin: auto;
+            border-radius: 12px;
+        }
+
+        input {
+            padding: 12px;
+            width: 80%;
+            margin: 15px;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: #0876c9;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Certificate Verification</h1>
+    <p>Algorand Blockchain Project</p>
+
+    <input type="text" id="certificateId"
+           placeholder="Enter Certificate ID">
+
+    <br>
+
+    <button onclick="verifyCertificate()">
+        Verify Certificate
+    </button>
+
+    <p id="result"></p>
+</div>
+
+<script>
+function verifyCertificate() {
+    let id = document.getElementById("certificateId").value;
+
+    if (id.trim() === "") {
+        document.getElementById("result").innerHTML =
+            "Please enter a Certificate ID.";
+    } else {
+        document.getElementById("result").innerHTML =
+            "Demo only: Blockchain verification is not connected yet.";
+    }
+}
+</script>
+
+</body>
+</html>

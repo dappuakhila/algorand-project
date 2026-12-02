@@ -1,11 +1,14 @@
 function verifyCertificate() {
-    let id = document.getElementById("certificateId").value;
+    let id = document.getElementById("certificateId").value.trim();
     let result = document.getElementById("result");
 
-    if (id.trim() === "") {
-        result.innerHTML = "Please enter Certificate ID";
-    } else {
-        result.innerHTML = "Demo: Certificate ID " + id +
-        " entered successfully!";
+    if (id === "") {
+        result.innerHTML = "Please enter a Certificate ID.";
+    }
+    else if (id === "CERT123") {
+        result.innerHTML = "Certificate is Valid!";
+    }
+    else {
+        result.innerHTML = "Certificate Not Found!";
     }
 }
